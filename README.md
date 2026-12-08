@@ -104,27 +104,26 @@ Computer Science student at Galgotias University, graduating in 2028.
 </p>
 
 ---
-
 ## 📊 Developer Activity
 
-### 🗓️ Contribution Calendar
-
-<p align="center">
-  <img src="metrics.plugin.isocalendar.svg" alt="Isometric GitHub contribution calendar" width="420" />
-</p>
-
-### 🧩 LeetCode
-
-<p align="center">
-  <img src="metrics.plugin.leetcode.svg" alt="GitHub Actions-generated LeetCode metrics" width="700" />
-</p>
+<table>
+  <tr>
+    <td width="45%" valign="top" align="center">
+      <h3>🗓️ Contribution Calendar</h3>
+      <img src="metrics.plugin.isocalendar.svg" alt="GitHub contribution calendar" width="100%" />
+    </td>
+    <td width="55%" valign="top" align="center">
+      <h3>🧩 LeetCode</h3>
+      <img src="metrics.plugin.leetcode.svg" alt="LeetCode metrics" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ### ⏱️ WakaTime
 
 <p align="center">
-  <img src="metrics.plugin.wakatime.svg" alt="GitHub Actions-generated WakaTime statistics" width="700" />
+  <img src="metrics.plugin.wakatime.svg" alt="WakaTime statistics" width="700" />
 </p>
-
 ---
 
 ## 📈 GitHub Analytics
