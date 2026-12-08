@@ -23,8 +23,11 @@ Computer Science student at Galgotias University, graduating in 2028.
 
 - 🚀 Building **Horizon AI Runtime** — distributed AI inference across heterogeneous machines.
 - 🛡️ Developing **ThreatTrace** — AI-powered email threat detection and forensic intelligence.
+- 🩺 Building **GlycoTwin** — a diabetes digital-twin platform connecting patients, doctors, and ML research.
 - 🔓 Contributing to open source and exploring systems engineering.
 - 👨‍🏫 Mentoring 100+ students through the Galgotias Web Development Club.
+
+## 🚀 Featured Projects
 
 ## 🚀 Featured Projects
 
@@ -49,8 +52,19 @@ Computer Science student at Galgotias University, graduating in 2028.
       <a href="http://threattrace.me/">Live Demo</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🩺 GlycoTwin</h3>
+      A diabetes digital-twin platform featuring a native Android patient application, doctor dashboard, consent-based health data sharing, glucose analytics, lifestyle and medication tracking, and a dedicated ML research service.
+      <br/><br/>
+      <sub>Kotlin · Jetpack Compose · Next.js · TypeScript · Express · PostgreSQL · FastAPI · XGBoost</sub>
+      <br/><br/>
+      <a href="https://github.com/Hellkryptonium/glycotwin">Repository</a> ·
+      <a href="https://glycotwin.me">Live Demo</a> ·
+      <a href="https://api.glycotwin.me">API</a>
+    </td>
+  </tr>
 </table>
-
 ---
 
 ## 🧰 Tech Stack
@@ -77,6 +91,16 @@ Computer Science student at Galgotias University, graduating in 2028.
   <img src="https://img.shields.io/badge/Google_Cloud-9CB9FF?style=flat-square&logo=googlecloud&logoColor=242938" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/AWS-E8BB83?style=flat-square&logo=amazonwebservices&logoColor=242938" alt="AWS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Express-C5CAD5?style=flat-square&logo=express&logoColor=242938" alt="Express" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=242938" alt="Drizzle ORM" />
 </p>
 
 ---
