@@ -129,10 +129,11 @@ Computer Science student at Galgotias University, graduating in 2028.
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hellkryptonium&theme=dark&hide_border=true&include_all_commits=false&count_private=false&show_icons=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9&icon_color=79C0FF" alt="GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hellkryptonium&theme=dark&hide_border=true&layout=compact&langs_count=8&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Most used programming languages" height="165" />
+  <img src="metrics.github.stats.svg" alt="GitHub statistics" width="49%" />
+  <img src="metrics.github.languages.svg" alt="Most used programming languages" width="49%" />
 </p>
 
+---
 
 
 
