@@ -117,12 +117,13 @@ Computer Science student at Galgotias University, graduating in 2028.
   </tr>
 </table>
 
-### ⏱️ WakaTime
+
+## ⏱️ WakaTime
 
 <p align="center">
   <img src="metrics.plugin.wakatime.svg" alt="WakaTime statistics" width="700" />
 </p>
----
+
 
 ## 📈 GitHub Analytics
 
@@ -131,7 +132,6 @@ Computer Science student at Galgotias University, graduating in 2028.
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hellkryptonium&theme=dark&hide_border=true&layout=compact&langs_count=8&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Most used programming languages" height="165" />
 </p>
 
----
 
 ---
 
