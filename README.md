@@ -29,8 +29,6 @@ Computer Science student at Galgotias University, graduating in 2028.
 
 ## 🚀 Featured Projects
 
-## 🚀 Featured Projects
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -65,7 +63,7 @@ Computer Science student at Galgotias University, graduating in 2028.
     </td>
   </tr>
 </table>
----
+
 
 ## 🧰 Tech Stack
 
